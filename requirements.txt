@@ -1,0 +1,10 @@
+streamlit
+torch
+ollama
+pinecone
+langchain-community
+langchain-pinecone
+langchain-text-splitters
+sentence-transformers
+pypdf
+numpy
